@@ -2,16 +2,16 @@ Minimal Viable Product Feature List
 
 ## Create User, Guest Demo Login, Account 
 1. **Users** can: 
-    * sign in, create account, and logout.
+    * `Sign in`, `Create account`, and `Log out`.
     * Demo Users can visit the site and experience the features.
 2. **Logged in Users** are:
-    * directed to their profile/feed page.
+    * directed to their `Review Feed` page.
 3. **Logged out Users** are: 
-    * directed to the homepage.
+    * directed to the `Homepage`.
 
 ## Wines
 1. **Logged in** and **Demo Users** can: 
-    * Create, edit, delete `Wines`.
+    * `Add`, `Edit`, `Delete` `Wines`.
 
 ## Checkins and Reviews
 1. **Logged in** and **Demo Users** can: 
@@ -19,17 +19,17 @@ Minimal Viable Product Feature List
 
 ## Review Feed
 1. **Logged in** and **Demo Users** can: 
-    * View review feed for selected `Wines`.
+    * `View` review feed for selected `Wines`.
 
 ## Profile
 1. **Logged in** and **Demo Users** can:  
-    * View feed of wines on homepage
-    * View favorited wines and friends
+    * `View` feed of recently liked `Wines`
+    * `View` favorited wines and friends (Bonus)
 
 ## Bonus: Friendships
 1. **Logged in** and **Demo Users** can:
-    * Add and Remove Friends
-    * See friends reviews on profile feed
+    * `Add` and `Remove` Friends
+    * `View` friends reviews on profile feed
 
 ## Bonus: Search
 1. **Logged in** and **Demo Users** can:
@@ -37,7 +37,7 @@ Minimal Viable Product Feature List
 
 ## Bonus: Venues
 1. **Logged in** and **Demo Users** can:
-    * add, edit, delete, view, and add dates for a `Venue`
+    * `Add`, `Edit`, `Delete`, `View` and add dates for a `Venue`
 
 ## Bonus: Badges
 1. **Logged in** and **Demo Users** can:
@@ -45,8 +45,8 @@ Minimal Viable Product Feature List
 
 ## Bonus: AWS Upload
 1. **Logged in** and **Demo Users** can:
-    * post images of wine and venue with comments
+    * upload images of `Wines` and `Venues` with comments
 
 ## Bonus: Google Maps
 1. **Logged in** and **Demo Users** can:
-    * search a venue by location and find by Google Maps
+    * search `Venues` by location and find by Google Maps
