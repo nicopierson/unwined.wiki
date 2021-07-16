@@ -43,7 +43,6 @@
 
 ### Sequelize Associations
 - belongsTo `Users`
-- belongsTo `Stores`
 - hasMany `CheckIns`
 
 ## CheckIns ✅ 
