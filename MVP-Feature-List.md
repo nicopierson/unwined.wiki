@@ -11,11 +11,11 @@
 
 ## Wines
 1. **Logged in** and **Demo Users** can: 
-    * `Add`, `Edit`, `Delete` `Wines`.
+    * CRUD for `Wines`.
 
 ## Checkins and Reviews
 1. **Logged in** and **Demo Users** can: 
-    * `Add`, `Edit`, `Delete` Reviews for `Wines`.
+    * CRUD `CheckIns` for `Wines`.
 
 ## Review Feed
 1. **Logged in** and **Demo Users** can: 
@@ -29,7 +29,7 @@
 ## Bonus: Friendships
 1. **Logged in** and **Demo Users** can:
     * `Add` and `Remove` Friends
-    * `View` friends reviews on profile feed
+    * `View` friends `CheckIns` on profile feed
 
 ## Bonus: Search
 1. **Logged in** and **Demo Users** can:
@@ -37,7 +37,7 @@
 
 ## Bonus: Venues
 1. **Logged in** and **Demo Users** can:
-    * `Add`, `Edit`, `Delete`, `View` and add dates for a `Venue`
+    * CRUD and add dates for `Venues` 
 
 ## Bonus: Badges
 1. **Logged in** and **Demo Users** can:
@@ -46,6 +46,7 @@
 ## Bonus: AWS Upload
 1. **Logged in** and **Demo Users** can:
     * upload images of `Wines` and `Venues` with comments
+    * `Delete` On Cascade if `Checkins` are deleted
 
 ## Bonus: Google Maps
 1. **Logged in** and **Demo Users** can:
