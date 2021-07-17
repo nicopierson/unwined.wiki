@@ -11,9 +11,9 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### Sequelize Associations
-- belongsTo `Stores`
+- belongsTo `Wineries`
 - hasMany `Wines`
-- hasMany `CheckIns`
+- hasMany `Reviews`
 
 ## Wines 🍷 
 | column name | data type | details | key |
@@ -24,7 +24,7 @@
 | description | text | NULL | |
 | origin | varchar | NOT NULL | |
 | userId | integer | NOT NULL | FK |
-| storeId | integer | NOT NULL | FK |
+| wineryId | integer | NOT NULL | FK |
 | colorTypeId | integer | NOT NULL | FK |
 | wineTypeId | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
@@ -32,12 +32,12 @@
 
 ### Sequelize Associations
 - belongsTo `Users`
-- belongsTo `Stores`
-- hasMany `CheckIns`
+- belongsTo `Wineries`
+- hasMany `Reviews`
 - belongsTo `ColorType`
 - belongsTo `WineType`
 
-## Stores 🏪 
+## Wineries 🏪 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -48,9 +48,9 @@
 
 ### Sequelize Associations
 - belongsTo `Users`
-- hasMany `CheckIns`
+- hasMany `Reviews`
 
-## CheckIns ✅ 
+## Reviews ✅ 
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -75,7 +75,7 @@
 ### Sequelize Associations
 - hasMany `Wines`
 
-## Types
+## ColorTypes
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
