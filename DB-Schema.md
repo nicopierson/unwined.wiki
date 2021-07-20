@@ -20,9 +20,15 @@
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
 | name | varchar | NOT NULL | |
-| imageUrl | varchar | NOT NULL | |
+| imageUrl | varchar | NULL | |
 | description | text | NULL | |
-| origin | varchar | NOT NULL | |
+| province | varchar | NULL | |
+| country | varchar | NOT NULL | |
+| price | decimal | NOT NULL | |
+| rating | integer | NOT NULL | |
+| designation | varchar | NULL | |
+| region_1 | varchar | NULL | |
+| region_2 | varchar | NULL | |
 | userId | integer | NOT NULL | FK |
 | wineryId | integer | NOT NULL | FK |
 | colorTypeId | integer | NOT NULL | FK |
@@ -42,7 +48,8 @@
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
 | name | string | NOT NULL, UNIQUE | |
-| ownerId | string | NOT NULL | FK |
+| country | string | NOT NULL | |
+| ownerId | integer | NOT NULL | FK |
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 
