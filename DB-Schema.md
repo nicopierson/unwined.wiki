@@ -11,7 +11,7 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### Sequelize Associations
-- belongsTo `Wineries`
+- hasMany `Wineries`
 - hasMany `Wines`
 - hasMany `Reviews`
 
@@ -55,7 +55,7 @@
 
 ### Sequelize Associations
 - belongsTo `Users`
-- hasMany `Reviews`
+- hasMany `Wines`
 
 ## Reviews ✅ 
 | column name | data type | details | key |
@@ -68,8 +68,8 @@
 | updated_at | timestamp | NOT NULL | |
 
 ### Sequelize Associations
-- hasMany `Users`
-- hasMany `Wines`
+- belongsTo `Users`
+- belongsTo `Wines`
 
 ## WineTypes 🍇 
 | column name | data type | details | key |
